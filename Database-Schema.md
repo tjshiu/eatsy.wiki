@@ -1,1 +1,49 @@
 Database Schema
+
+|column name | data type | details|
+|---|---|---|
+|id| integer| not null, primary key|
+|username| string| not null, indexed, unique |
+|email | string | indexed, unique |
+|password_digest | string | not null |
+|session_token | string|  not null |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
+
+
+Products
+
+|column name | data type | details|
+|---|---|---|
+|id| integer| not null, primary key|
+|description | text |not null |
+| cost | float | not null |
+|stock | integer | not null |
+
+Images
+
+|column name | data type | details|
+|---|---|---|
+|id| integer| not null, primary key|
+| product_id | integer | not null, foreign key, indexed|
+| image_url | string | not null |
+
+Shopping Cart Items
+
+|column name | data type | details|
+|---|---|---|
+|id| integer| not null, primary key|
+|user_id | integer |not null, foreign key |
+|product_id | integer |not null, foreign key|
+|quantity | integer | not null |
+
+Reviews
+
+|column name | data type | details|
+|---|---|---|
+|id| integer| not null, primary key|
+|user_id | integer |not null, foreign key|
+|product_id | integer |not null, foreign key|
+|rating |  integer |not null, range(0-5) | 
+|comments | string |not null |
+ 
