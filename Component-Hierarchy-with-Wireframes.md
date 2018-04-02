@@ -35,5 +35,8 @@
 ![productForm](https://github.com/tjshiu/eatsy/blob/master/wireframes/Product%20Form.png)
 ![Product Show](https://github.com/tjshiu/eatsy/blob/master/wireframes/Screen%20Shot%202018-04-02%20at%203.13.11%20PM.png)
 
+![SignIn](https://github.com/tjshiu/eatsy/blob/master/wireframes/SignIn.png)
+![Register](https://github.com/tjshiu/eatsy/blob/master/wireframes/Register.png)
+
 
   
