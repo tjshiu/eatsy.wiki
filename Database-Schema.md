@@ -17,6 +17,7 @@ Products
 |column name | data type | details|
 |---|---|---|
 |id| integer| not null, primary key|
+|overview | text | not null |
 |description | text |not null |
 | cost | float | not null |
 |stock | integer | not null |
