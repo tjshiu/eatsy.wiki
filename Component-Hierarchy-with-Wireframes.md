@@ -16,6 +16,7 @@
 
 **Note**: All other components are rendered inside of MainPage
 ![Homepage](https://github.com/tjshiu/eatsy/blob/master/wireframes/Homepage.png)
+![Search](https://github.com/tjshiu/eatsy/blob/master/wireframes/Search.png)
 ### Products
 * ProductIndexContainer + ProductIndex
   * Route: /#/dashboard
@@ -33,4 +34,6 @@
 ![productIndex](https://github.com/tjshiu/eatsy/blob/master/wireframes/Product%20Index.png)
 ![productForm](https://github.com/tjshiu/eatsy/blob/master/wireframes/Product%20Form.png)
 ![Product Show](https://github.com/tjshiu/eatsy/blob/master/wireframes/Screen%20Shot%202018-04-02%20at%203.13.11%20PM.png)
+
+
   
