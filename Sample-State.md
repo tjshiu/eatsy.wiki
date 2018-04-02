@@ -57,13 +57,13 @@ Sample State
        id: 1,
        username: "JonSnow"
        imageUrl: "ironking.com/img"
-       shoppingCart: [1, 2]
+       shoppingCart: {1:1, 2:2}
     },
     2: {
        id: 2,
        username: "Dany"
        imageUrl: "ironking.com/dragons"
-       shoppingCart: [3]
+       shoppingCart: {3: 1}
     }
    },
    shoppingCart: {
@@ -99,7 +99,7 @@ Sample State
       id: 2,
       username: "Dany",
       imageUrl: "ironking.com/dragons"
-      shoppingCart: [3]
+      shoppingCart: {3: 1} 
     }
   }
 }
