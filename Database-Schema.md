@@ -21,7 +21,6 @@ Products
 |overview | text | not null |
 |description | text |not null |
 | cost | float | not null, indexed |
-|stock | integer | not null |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 
