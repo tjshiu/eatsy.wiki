@@ -17,9 +17,10 @@ Products
 |column name | data type | details|
 |---|---|---|
 |id| integer| not null, primary key|
+|product_name | string| not null, indexed |
 |overview | text | not null |
 |description | text |not null |
-| cost | float | not null |
+| cost | float | not null, indexed |
 |stock | integer | not null |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
