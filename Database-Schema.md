@@ -19,6 +19,8 @@ Products
 |description | text |not null |
 | cost | float | not null |
 |stock | integer | not null |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
 
 Images
 
@@ -27,6 +29,8 @@ Images
 |id| integer| not null, primary key|
 | product_id | integer | not null, foreign key, indexed|
 | image_url | string | not null |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
 
 Shopping Cart Items
 
@@ -36,6 +40,8 @@ Shopping Cart Items
 |user_id | integer |not null, foreign key |
 |product_id | integer |not null, foreign key|
 |quantity | integer | not null |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
 
 Reviews
 
@@ -46,4 +52,6 @@ Reviews
 |product_id | integer |not null, foreign key|
 |rating |  integer |not null, range(0-5) | 
 |comments | string |not null |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
  
