@@ -1,7 +1,7 @@
 # Routes
 
 ## HTML
-* GET / StaticPagesController#Root
+* GET / StaticPagesController#root
 
 ## API EndPoints
 ### Users
