@@ -32,7 +32,7 @@
 
 * Index on ```user_id```, unique: true
 * Index on ```product_name```
-* Index on ```[user_id, product_name]``` unique: true
+* Index on ``` [user_id, product_name] ``` unique: true
 * ```user_id``` references ```User```
 
 
@@ -62,7 +62,7 @@
 
 * Index on ```user_id```, unique: true
 * Index on ```product_id```, unique: true
-* Index on [user_id, product_id] unique: true
+* Index on ```[user_id, product_id]``` unique: true
 * ```product_id``` references ```Products```
 * ```user_id``` references ```User```
 
@@ -80,6 +80,6 @@
 
 * Index on ```user_id```, unique: true
 * Index on ```product_id```, unique: true
-* Index on [user_id, product_id] unique: true
+* Index on ```[user_id, product_id]``` unique: true
 * ```product_id``` references ```Products```
 * ```user_id``` references ```User```
