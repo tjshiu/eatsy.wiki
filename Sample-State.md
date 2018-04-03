@@ -87,7 +87,7 @@ Sample State
       id: 13,
       username: "Dany",
       imageUrl: "ironking.com/dragons"
-      shoppingCartId: [987,567]
+      shoppingCartItemIds: [987,567]
     }
   }
 }
