@@ -64,12 +64,12 @@ Sample State
    },
    shoppingCart: {
      987: {
-        id: 1
+        id: 987
         productId: 1
         quantity: 1
      },
      567: {
-        id: 2
+        id: 567
         productId: 2
         quantity: 2
      }
