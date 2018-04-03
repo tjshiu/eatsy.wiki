@@ -1,4 +1,6 @@
-Database Schema
+# Database Schema
+
+## 
 
 |column name | data type | details|
 |---|---|---|
@@ -12,7 +14,7 @@ Database Schema
 |updated_at | datetime | not null |
 
 
-Products
+## Products
 
 |column name | data type | details|
 |---|---|---|
@@ -25,7 +27,7 @@ Products
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 
-Images
+## Images
 
 |column name | data type | details|
 |---|---|---|
@@ -35,7 +37,7 @@ Images
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 
-Shopping Cart Items
+## Shopping Cart Items
 
 |column name | data type | details|
 |---|---|---|
@@ -46,7 +48,7 @@ Shopping Cart Items
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 
-Reviews
+## Review
 
 |column name | data type | details|
 |---|---|---|
@@ -54,7 +56,7 @@ Reviews
 |user_id | integer |not null, foreign key|
 |product_id | integer |not null, foreign key|
 |rating |  integer |not null, range(0-5) | 
-|comments | string |not null |
+|comment | string |not null |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
  
