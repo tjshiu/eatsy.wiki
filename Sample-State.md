@@ -84,7 +84,7 @@ Sample State
   },
   sessions: {
     currentUser: {
-      id: 2,
+      id: 13,
       username: "Dany",
       imageUrl: "ironking.com/dragons"
       shoppingCartId: [987,567]
