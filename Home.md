@@ -1,4 +1,4 @@
-# Welcome to the Eatsy wiki!
+Welcome to the Eatsy wiki!
 
 ## Eatsy Design Documents
 [Eatsy Live](https://github.com/tjshiu/eatsy)
