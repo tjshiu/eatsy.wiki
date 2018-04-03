@@ -1,5 +1,5 @@
 Sample State
-```javascript
+```JavaScript
 {
   entities: {
    products: {
@@ -8,82 +8,70 @@ Sample State
        productName: "Salmon Dinner"
        overview: "Light, hearty, and delicious fresh caught Salmon",
        description: "Enjoy a evening meal of salmon cooked fresh for you at your own home. We bring all the ingredients and help make something that you and your family will enjoy.",
-       size: "Dinner for four",
        cost: 50.00,
-       images: [2],
-       reviews: []
+       imageIds: [24],
+       reviewIds: []
     },
      2: {
        id: 2,
        productName: "Brunch Special for two"
        overview: "Quirky brunch special for two",
        description: "We come in and create a meal that you and someone special will enjoy with a few surprises.",
-       size: "2",
        cost: 30.00,
-       images: [1],
-       reviews: [1, 2]
+       imageIds: [23],
+       reviewIds: [56, 57]
     }
    },
    images {
-     1: {
-       id: 1
+     23: {
+       id: 23
        productId: 1
        imageUrl: "salmondinnner.com"
      }
-     2: {
-       id: 2
+     24: {
+       id: 24
        productId: 2
        imageUrl: "brunchspecial.com"
      }
    },
    reviews {
-     1: {
-       id: 1
-       userId: 2
+     56: {
+       id: 56
+       userId: 12
        productId: 1
        rating: 5
-       comments: "Where are my dragons?"
+       comment: "Where are my dragons?"
      }
-     2: {
-       id: 2
-       userId: 1
+     57: {
+       id: 57
+       userId: 12
        productId: 2
        rating: 1
-       comments: "White Walkers"
+       comment: "White Walkers"
      }
    },
    users: {
-     1: {
-       id: 1,
+     12: {
+       id: 12,
        username: "JonSnow"
        imageUrl: "ironking.com/img"
-       shoppingCart: {1:1, 2:2}
     },
-    2: {
-       id: 2,
+    13: {
+       id: 13,
        username: "Dany"
        imageUrl: "ironking.com/dragons"
-       shoppingCart: {3: 1}
     }
    },
    shoppingCart: {
-     1: {
+     987: {
         id: 1
-        userId: 1
         productId: 1
         quantity: 1
-     }
-     2: {
+     },
+     567: {
         id: 2
-        userId: 1
         productId: 2
         quantity: 2
-     }
-     3: {
-        id: 3
-        userId: 1
-        productId: 2
-        quantity: 1
      }
    }
   },
@@ -99,7 +87,7 @@ Sample State
       id: 2,
       username: "Dany",
       imageUrl: "ironking.com/dragons"
-      shoppingCart: {3: 1} 
+      shoppingCartId: [987,567]
     }
   }
 }
