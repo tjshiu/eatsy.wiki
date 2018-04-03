@@ -1,4 +1,6 @@
-Welcome to the eatsy wiki!
+Welcome to the Eatsy wiki!
+
+*[Eatsy](https://github.com/tjshiu/eatsy)
 
 * [MVP List](https://github.com/tjshiu/eatsy/wiki/MVP-List)
 * [Database Schema](https://github.com/tjshiu/eatsy/wiki/Database-Schema)
