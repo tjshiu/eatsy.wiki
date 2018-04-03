@@ -12,7 +12,7 @@
 * ```POST /api/session``` -Log In
 * ```DELETE /api/session``` -Log out
 
-### Products
+### ```Products```
 * ```GET /api/products``` -All Products
 * ```GET /api/products/:id``` -A product
 * ```POST /api/products``` -Create a Product
@@ -25,10 +25,10 @@
 * ```PATCH /api/reviews/:id``` - Update/Edit a review
 * ```DELETE /api/reviews/:id``` -Delete a review
 
-### ```Shopping Cart
+### ```Shopping Cart```
 * ```GET /api/shoppingCart``` -return current user's shoppingCart items
 
-### ```Search
+### ```Search```
 * ```GET /api/search/``` -Returns items in the search
 
 ## Frontend Routes
