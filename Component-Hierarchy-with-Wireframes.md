@@ -1,42 +1,76 @@
 ## Component Hierarchy with Wireframes
 
 ### Functional Component Hierarchy
-* Root
-  * App
-    * NavBar
-    * MainPage
-    * Footer
+* `Root`
+  * `App`
+    * `NavBar`
+    * `MainPage`
+    * `Footer`
 
 ### NavBar
-* NavBar
+* `NavBar`
   * Components
-    * SessionButtonsContainer + SessionButtons + ShoppingCart
-       * State: session
-    * SearchContainer + Search
+    * `SessionButtonsContainer` + `SessionButtons` + `ShoppingCart`
+       * State: `session`
+    * `SearchContainer` + `Search`
 
 **Note**: All other components are rendered inside of MainPage
-![Homepage](https://github.com/tjshiu/eatsy/blob/master/wireframes/Homepage.png)
-![Search](https://github.com/tjshiu/eatsy/blob/master/wireframes/Search.png)
+
+### Homepage
+* `ProductIndexContainer` + `ProductIndex`
+  * Route: `/#/`
+  * State: `products`
+  * Components
+    * `ProductIndexItem`
+        *State: `product[:id]`
+* `Search Container` + `SearchForm`
+* `Splash`
+
+![Homepage](https://github.com/tjshiu/eatsy/blob/master/wireframes/Hompage.png)
+
 ### Products
-* ProductIndexContainer + ProductIndex
-  * Route: /#/dashboard
-  * State: products
+* `ProductIndexContainer` + `ProductIndex`
+  * Route: `/#/products`
+  * State: `products`
   * Components
-    * ProductIndexItem
-        *State: Product[:id]
-* ProductShowContainer + ProductShow
-  * Route: /#/product/:productId
-  * State: product[:id]
+    * `ProductIndexItem`
+        * State: `product[:id]`
+* `SearchContainer` + `SearchNarrowForm`
+  * Route: `/#/products`
+  * State: `search`
+
+![Product Index](https://github.com/tjshiu/eatsy/blob/master/wireframes/Product%20Index.png)
+
+* `ProductShowContainer` + `ProductShow`
+  * Route: `/#/product/:productId`
+  * State: `product[:id]`
   * Components
-    * ProductIndexItem
-        *State: Product[:id]
+    * `ProductShowOverview`
+       * State: `product[:id]`
+    * `ProductShowDescription`
+       * State: `product[:id]`
+* `ShoppingCartFormContainer` + `ShoppingCartForm`
+  * Route: `/#/product/:productId`
+  * State: `product[:id]`
+* `ReviewIndexContainer` + `Review Index`
+  * Route: `/#/product/:productId`
+  * State: `product[:id]`
+  * Components
+    * `ReviewIndexItem`
+        * State: `product[:id]`
 
-![productIndex](https://github.com/tjshiu/eatsy/blob/master/wireframes/Product%20Index.png)
-![productForm](https://github.com/tjshiu/eatsy/blob/master/wireframes/Product%20Form.png)
-![Product Show](https://github.com/tjshiu/eatsy/blob/master/wireframes/Screen%20Shot%202018-04-02%20at%203.13.11%20PM.png)
+![Product Show](https://github.com/tjshiu/eatsy/blob/master/wireframes/Product%20Show.png)
 
-![SignIn](https://github.com/tjshiu/eatsy/blob/master/wireframes/SignIn.png)
-![Register](https://github.com/tjshiu/eatsy/blob/master/wireframes/Register.png)
+* 'ReviewFormContainer + ReviewForm
+  * Route: `/#/product/:productId`
+  * State: `product[:id]`
+
+![Review Form](https://github.com/tjshiu/eatsy/blob/master/wireframes/Product%20Show%20lower%20half%20with%20Review%20Form.png)
+
+
+
+
+
 
 
   
