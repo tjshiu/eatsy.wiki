@@ -1,9 +1,8 @@
-Welcome to the Eatsy wiki!
+# Welcome to the Eatsy wiki!
 
-Come look at the live version:
-* [Eatsy](https://github.com/tjshiu/eatsy)
+## Eatsy Design Documents
+[Eatsy Live](https://github.com/tjshiu/eatsy)
 
-Wiki Links:
 * [MVP List](https://github.com/tjshiu/eatsy/wiki/MVP-List)
 * [Database Schema](https://github.com/tjshiu/eatsy/wiki/Database-Schema)
 * [Routes](https://github.com/tjshiu/eatsy/wiki/Routes)
