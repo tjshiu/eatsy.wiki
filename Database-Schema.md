@@ -25,7 +25,7 @@
 |```product_name``` | string| not null, indexed |
 |```overview``` | text | not null |
 |```description``` | text |not null |
-|``` cost``` | float | not null, indexed |
+|``` cost``` | float | not null |
 |```created_at``` | datetime | not null |
 |```updated_at``` | datetime | not null |
 
