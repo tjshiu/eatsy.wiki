@@ -20,9 +20,8 @@
 * ```DELETE /api/products/:id``` -Delete a product
 
 ### ```Reviews```
-* ```GET /api/reviews``` -Reviews
 * ```POST /api/products/:product_id/reviews``` -Create a review
-* ```PATCH /api/reviews/:id``` - Update/Edit a review
+* ```PATCH /api/reviews/:id``` -Update/Edit a review
 * ```DELETE /api/reviews/:id``` -Delete a review
 
 ### ```Shopping Cart```
