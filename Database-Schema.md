@@ -59,8 +59,6 @@
 |```created_at ```| datetime | not null |
 |```updated_at ```| datetime | not null |
 
-* Index on ```user_id```, unique: true
-* Index on ```product_id```, unique: true
 * Index on ```[user_id, product_id]``` unique: true
 * ```product_id``` references ```Products```
 * ```user_id``` references ```User```
