@@ -62,7 +62,7 @@ Sample State
        imageUrl: "ironking.com/dragons"
     }
    },
-   shoppingCart: {
+   shoppingCartItems: {
      987: {
         id: 987
         productId: 1
