@@ -36,19 +36,6 @@
 * ```user_id``` references ```User```
 
 
-## ```Images```
-
-|column name | data type | details|
-|---|---|---|
-|```id```| integer| not null, primary key|
-| ```product_id``` | integer | not null, foreign key, indexed|
-| ```image_url``` | string | not null |
-|```created_at``` | datetime | not null |
-|```updated_at``` | datetime | not null |
-
-* Index on ```product_id```, unique: true
-* ```product_id``` references ```Products```
-
 ## ```Shopping Cart Items```
 
 |column name | data type | details|
