@@ -26,6 +26,7 @@
 |```overview``` | text | not null |
 |```description``` | text |not null |
 |``` cost``` | float | not null |
+| ```image_url```| string| not null |
 |```created_at``` | datetime | not null |
 |```updated_at``` | datetime | not null |
 
