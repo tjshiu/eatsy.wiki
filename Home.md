@@ -1,7 +1,7 @@
 Welcome to the Eatsy wiki!
 
 ## Eatsy Design Documents
-[Eatsy Live](https://github.com/tjshiu/eatsy)
+[Eatsy Live](https://eatsyapp.herokuapp.com/#/)
 
 * [MVP List](https://github.com/tjshiu/eatsy/wiki/MVP-List)
 * [Database Schema](https://github.com/tjshiu/eatsy/wiki/Database-Schema)
