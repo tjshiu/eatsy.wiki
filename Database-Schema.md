@@ -29,7 +29,7 @@
 |```created_at``` | datetime | not null |
 |```updated_at``` | datetime | not null |
 
-* Index on ```user_id```, unique: true
+* Index on ```user_id```
 * Index on ```product_name```
 * Index on ``` [user_id, product_name] ``` unique: true
 * ```user_id``` references ```User```
