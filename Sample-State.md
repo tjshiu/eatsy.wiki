@@ -6,6 +6,7 @@ Sample State
      1: {
        id: 1,
        productName: "Salmon Dinner"
+       userId: 13,
        overview: "Light, hearty, and delicious fresh caught Salmon",
        description: "Enjoy a evening meal of salmon cooked fresh for you at your own home. We bring all the ingredients and help make something that you and your family will enjoy.",
        cost: 50.00,
@@ -14,7 +15,8 @@ Sample State
     },
      2: {
        id: 2,
-       productName: "Brunch Special for two"
+       productName: "Brunch Special for two",
+       userId: 13,
        overview: "Quirky brunch special for two",
        description: "We come in and create a meal that you and someone special will enjoy with a few surprises.",
        cost: 30.00,
