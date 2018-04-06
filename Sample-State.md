@@ -77,12 +77,13 @@ Sample State
   },
   ui: {
     loading: true/false
-  },
+  }
   errors: {
-    login: ["Incorrect username/password combination"],
-    productForm: ["Cannot be blank!"],
+    signIn: ["Incorrect username/password combination"],
+    register: ["Username cannot be blank", "Password must be a minimum length of six, "Email cannot be blank"],
+    productForm: ["Cannot be blank!"]
   },
-  sessions: {
+  session: {
     currentUser: {
       id: 13,
       username: "Dany",
