@@ -10,7 +10,7 @@ Sample State
        overview: "Light, hearty, and delicious fresh caught Salmon",
        description: "Enjoy a evening meal of salmon cooked fresh for you at your own home. We bring all the ingredients and help make something that you and your family will enjoy.",
        cost: 50.00,
-       imageIds: [24],
+       imageUrl: "salmon.com/img",
        reviewIds: []
     },
      2: {
@@ -20,7 +20,7 @@ Sample State
        overview: "Quirky brunch special for two",
        description: "We come in and create a meal that you and someone special will enjoy with a few surprises.",
        cost: 30.00,
-       imageIds: [23],
+       imageUrl: "brunch.com/img",
        reviewIds: [56, 57]
     }
    },
