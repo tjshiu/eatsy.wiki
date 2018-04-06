@@ -24,53 +24,53 @@ Sample State
    },
    images {
      23: {
-       id: 23
-       productId: 1
+       id: 23,
+       productId: 1,
        imageUrl: "salmondinnner.com"
      }
      24: {
-       id: 24
-       productId: 2
+       id: 24,
+       productId: 2,
        imageUrl: "brunchspecial.com"
      }
    },
    reviews {
      56: {
-       id: 56
-       userId: 12
-       productId: 1
-       rating: 5
+       id: 56,
+       userId: 12,
+       productId: 1,
+       rating: 5,
        comment: "Where are my dragons?"
      }
      57: {
-       id: 57
-       userId: 12
-       productId: 2
-       rating: 1
+       id: 57,
+       userId: 12,
+       productId: 2,
+       rating: 1,
        comment: "White Walkers"
      }
    },
    users: {
      12: {
        id: 12,
-       username: "JonSnow"
+       username: "JonSnow",
        imageUrl: "ironking.com/img"
     },
     13: {
        id: 13,
-       username: "Dany"
+       username: "Dany",
        imageUrl: "ironking.com/dragons"
     }
    },
    shoppingCartItems: {
      987: {
-        id: 987
-        productId: 1
+        id: 987,
+        productId: 1,
         quantity: 1
      },
      567: {
-        id: 567
-        productId: 2
+        id: 567,
+        productId: 2,
         quantity: 2
      }
    }
@@ -87,7 +87,7 @@ Sample State
     currentUser: {
       id: 13,
       username: "Dany",
-      imageUrl: "ironking.com/dragons"
+      imageUrl: "ironking.com/dragons",
       shoppingCartItemIds: [987,567]
     }
   }
